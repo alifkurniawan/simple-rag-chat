@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.idea/
+.git/
+# firebase-service-account.json is mounted as a volume at runtime, not baked into the image
+firebase-service-account.json
